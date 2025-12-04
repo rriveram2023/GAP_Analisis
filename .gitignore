@@ -1,0 +1,17 @@
+# Ignorar todos los CSV
+*.csv
+
+# Ignorar todos los Excel
+*.xlsx
+
+# Ignorar Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignorar carpeta Historial
+Historial/
+
+# Ignorar entorno virtual
+.venv/
+
+# Ignorar configuración de VS Code
+.vscode/
